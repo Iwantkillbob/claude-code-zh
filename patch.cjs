@@ -176,7 +176,7 @@ lit('Agents', '智能体');
 lit('Custom agents', '自定义智能体');
 lit('Subagents', '子智能体');
 lit('Make a CLAUDE.md file for instructions Claude will read every single time.', '创建 CLAUDE.md 文件，Claude 每次都会读取其中的指示。');
-lit('Tired of repeating yourself? Tell Claude to remember what you've told it using CLAUDE.md.', '厌倦了重复劳动？用 CLAUDE.md 让 Claude 记住你告诉它的内容。');
+lit('Tired of repeating yourself? Tell Claude to remember what you\'ve told it using CLAUDE.md.', '厌倦了重复劳动？用 CLAUDE.md 让 Claude 记住你告诉它的内容。');
 
 // ===================== 账户 / 登录 =====================
 lit('Switch account', '切换账户');
@@ -413,6 +413,10 @@ lit('By default, Claude asks you before editing a file. Press Shift-Tab or click
     '默认情况下，Claude 会在编辑文件前询问你。按 Shift-Tab 或点击模式选择器切换到自动接受模式，然后发送提示，即可看到 Claude 不间断地编辑！');
 lit('Press Shift-Tab twice, or click the mode picker twice, to cycle into Plan Mode. This forces Claude to write a detailed plan before it can edit any code.',
     '按两次 Shift-Tab，或点击两次模式选择器，即可切换进入计划模式。这会强制 Claude 在编辑任何代码前先写出详细计划。');
+lit('Connect new sessions to claude.ai/code automatically so you can view and control them from the web.',
+    '自动将新会话连接到 claude.ai/code，让你可以从网页端查看和控制它们。');
+lit('Remote Control is active · Continue here, on your phone, or at',
+    '远程控制已激活 · 在此处、手机或');
 
 // ─────────────────────────────────────────────────────────────────────────
 fs.writeFileSync(webviewFile, s, 'utf8');
