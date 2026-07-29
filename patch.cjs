@@ -405,6 +405,15 @@ lit('Type /model to pick the right tool for the job.', '输入 /model 选择合�
 lit('Adjust settings', '调整设置');
 lit('Send feedback', '发送反馈');
 
+// ===================== 引导提示与杂项 =====================
+lit('New session', '新建会话');
+lit('View and control this session from claude.ai/code',
+    '从 claude.ai/code 查看和控制此会话');
+lit('By default, Claude asks you before editing a file. Press Shift-Tab or click the mode picker to switch to Auto-Accept mode. Then, send a prompt and watch Claude edit without stopping!',
+    '默认情况下，Claude 会在编辑文件前询问你。按 Shift-Tab 或点击模式选择器切换到自动接受模式，然后发送提示，即可看到 Claude 不间断地编辑！');
+lit('Press Shift-Tab twice, or click the mode picker twice, to cycle into Plan Mode. This forces Claude to write a detailed plan before it can edit any code.',
+    '按两次 Shift-Tab，或点击两次模式选择器，即可切换进入计划模式。这会强制 Claude 在编辑任何代码前先写出详细计划。');
+
 // ─────────────────────────────────────────────────────────────────────────
 fs.writeFileSync(webviewFile, s, 'utf8');
 console.log('');
